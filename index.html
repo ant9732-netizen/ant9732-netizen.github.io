@@ -546,7 +546,14 @@
   .posters-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
+    gap: 10px;
+  }
+
+  @media (min-width: 760px) {
+    .posters-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
   }
 
   .posters-grid img {
@@ -1198,17 +1205,13 @@
 
       <div class="gallery-grid">
         <article class="photo-card">
-          <div class="photo-wrap">
-            <img src="img/building.jpg" alt="이현우고도수학 학원 건물 외관 및 합격 현수막" />
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:2px; background:#ECE8DC;">
+            <img src="img/building.jpg" alt="이현우고도수학 학원 낮 외관" style="width:100%; height:220px; object-fit:cover; display:block;" />
+            <img src="img/building-night.jpg" alt="이현우고도수학 학원 야간 외관" style="width:100%; height:220px; object-fit:cover; display:block;" />
           </div>
           <div class="photo-body">
-            <h3>학원 외관 · 주요 합격 실적</h3>
-            <p>내신·선행·수능·방학특강을 팀 또는 1:1로 지도하며 꾸준히 명문대 합격생을 배출해 왔습니다.</p>
-            <div class="results-pills">
-              <span class="result-pill">서울대 사범대</span>
-              <span class="result-pill">연세대 경제·사회과학</span>
-              <span class="result-pill">숭실대 건축학부</span>
-            </div>
+            <h3>학원 외관</h3>
+            <p>도곡1동 동신아파트 · 한신아파트 사이, 이현우고도수학 건물 낮과 밤 모습입니다.</p>
           </div>
         </article>
 
@@ -1234,11 +1237,15 @@
       </div>
 
       <div class="posters-row">
-        <h3>과거 강사진 모습</h3>
-        <p>오랜 기간 함께해 온 이현우고도수학 강사진과 학원 전단지 기록입니다.</p>
+        <h3>과거 강사진 · 학원 포스터 기록</h3>
+        <p>오랜 기간 함께해 온 이현우고도수학 강사진과 학원 전단지·포스터 기록입니다.</p>
         <div class="posters-grid">
           <img src="img/poster-green.jpg" alt="이현우고도수학 과거 강사진 전단지 1" />
           <img src="img/poster-black.jpg" alt="이현우고도수학 과거 강사진 전단지 2" />
+          <img src="img/poster-1.jpg" alt="이현우고도수학 과거 포스터 3" />
+          <img src="img/poster-2.jpg" alt="이현우고도수학 과거 포스터 4" />
+          <img src="img/poster-3.jpg" alt="이현우고도수학 과거 포스터 5" />
+          <img src="img/poster-4.jpg" alt="이현우고도수학 과거 포스터 6" />
         </div>
       </div>
     </section>
