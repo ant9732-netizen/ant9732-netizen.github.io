@@ -558,6 +558,144 @@
     background: #F4F2EA;
   }
 
+  /* Academy News Board */
+  .news-list {
+    background: var(--paper-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .news-item {
+    padding: 16px 18px;
+    border-bottom: 1px solid #ECE8DC;
+  }
+
+  .news-item:last-child {
+    border-bottom: none;
+  }
+
+  .news-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+    flex-wrap: wrap;
+  }
+
+  .news-tag {
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: var(--chalk-tint);
+    color: var(--chalk-green);
+  }
+
+  .news-tag.hot {
+    background: var(--amber-soft);
+    color: #9A5E08;
+  }
+
+  .news-date {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.78rem;
+    color: var(--ink-muted);
+  }
+
+  .news-item h3 {
+    font-size: 0.99rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 0 0 4px;
+    word-break: keep-all;
+  }
+
+  .news-item p {
+    font-size: 0.89rem;
+    color: var(--ink-muted);
+    margin: 0;
+    word-break: keep-all;
+  }
+
+  /* Comments Section */
+  .comments-wrap {
+    background: var(--paper-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px 18px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .comment-form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .comment-list {
+    display: grid;
+    gap: 10px;
+    margin-top: 14px;
+  }
+
+  .comment-item {
+    background: #FCFAF5;
+    border: 1px solid #E6E1D3;
+    border-radius: 12px;
+    padding: 12px 14px;
+  }
+
+  .comment-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+
+  .comment-author {
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: var(--chalk-green);
+  }
+
+  .comment-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.76rem;
+    color: var(--ink-muted);
+  }
+
+  .comment-del {
+    background: none;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 2px 7px;
+    font-size: 0.74rem;
+    color: var(--ink-muted);
+    cursor: pointer;
+    font-family: inherit;
+  }
+
+  .comment-body {
+    margin: 0;
+    font-size: 0.92rem;
+    color: var(--ink);
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  .comment-empty {
+    text-align: center;
+    padding: 18px 10px;
+    color: var(--ink-muted);
+    font-size: 0.88rem;
+  }
+
   /* Curriculum Tabs */
   .tabs-bar {
     display: grid;
@@ -963,7 +1101,9 @@
       <nav class="nav-links" aria-label="주요 메뉴">
         <a href="#strengths">학원 특징</a>
         <a href="#gallery">학원 현장</a>
+        <a href="#news">학원 소식</a>
         <a href="#curriculum">수업 과정</a>
+        <a href="#comments">댓글</a>
         <a href="#contact">오시는 길</a>
       </nav>
       <a href="#consult" class="topbar-cta">상담 신청</a>
@@ -1100,6 +1240,39 @@
           <img src="img/poster-green.jpg" alt="이현우고도수학 과거 강사진 전단지 1" />
           <img src="img/poster-black.jpg" alt="이현우고도수학 과거 강사진 전단지 2" />
         </div>
+      </div>
+    </section>
+
+    <section id="news">
+      <div class="sec-head">
+        <h2 class="sec-title">학원 소식</h2>
+        <p class="sec-sub">방학 운영 시간, 수업 안내, 공지사항을 한눈에 전해 드립니다.</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-top">
+            <span class="news-tag hot">공지</span>
+            <span class="news-date">2026.12.24</span>
+          </div>
+          <h3>겨울방학 중 운영 시간 안내</h3>
+          <p>방학중에는 오전 9:00 ~ 오후 4:00, 학기중에는 오후 1:00 ~ 밤 10:00에 운영합니다. 방문 상담 전 02-6083-1400으로 연락 부탁드립니다.</p>
+        </article>
+        <article class="news-item">
+          <div class="news-top">
+            <span class="news-tag">수업</span>
+            <span class="news-date">2026.12.24</span>
+          </div>
+          <h3>한 반 4~5명 소수 정예 · 1:1 첨삭 수업 운영</h3>
+          <p>학생 한 명 한 명의 풀이 과정과 오답을 직접 확인하는 4~5명 소수 1:1 첨삭 중심으로 지도하고 있습니다.</p>
+        </article>
+        <article class="news-item">
+          <div class="news-top">
+            <span class="news-tag">소식</span>
+            <span class="news-date">2026.12.24</span>
+          </div>
+          <h3>이현우고도수학 홈페이지 오픈</h3>
+          <p>학부모님과 학생들이 수업 과정과 운영 시간, 연락처를 편하게 보실 수 있도록 홈페이지를 새롭게 열었습니다.</p>
+        </article>
       </div>
     </section>
 
@@ -1283,6 +1456,22 @@
         </div>
       </div>
     </section>
+
+    <section id="comments">
+      <div class="sec-head">
+        <h2 class="sec-title">댓글 · 한줄 문의</h2>
+        <p class="sec-sub">학부모님·학생 여러분의 응원 메시지나 간단한 문의를 남겨 주세요.</p>
+      </div>
+      <div class="comments-wrap">
+        <form id="comment-form" class="comment-form-grid">
+          <input type="text" id="c-author" class="form-control" placeholder="이름 또는 닉네임 (예: 도곡동 학부모)" maxlength="24" />
+          <textarea id="c-body" class="form-control" placeholder="댓글이나 궁금한 점을 남겨 주세요." maxlength="300"></textarea>
+          <button type="submit" class="btn btn-primary" style="width:100%;">댓글 등록하기</button>
+        </form>
+        <p class="form-note">※ 현재 댓글 창은 작성하신 기기에 저장되는 기본 버전입니다. 모든 방문자가 함께 보는 실시간 공개 댓글(구글/깃허브/카카오 연동)이 필요하시면 원장님께 말씀해 주세요.</p>
+        <div id="comment-list" class="comment-list"></div>
+      </div>
+    </section>
   </main>
 
   <footer>
@@ -1388,6 +1577,112 @@
 
         renderLastInquiry();
         showToast('상담 메모가 저장되었어요');
+      });
+
+      // Comments (stored per-item key in localStorage)
+      const cForm = document.getElementById('comment-form');
+      const cAuthor = document.getElementById('c-author');
+      const cBody = document.getElementById('c-body');
+      const cList = document.getElementById('comment-list');
+
+      function getCommentKeys() {
+        const keys = [];
+        try {
+          for (let i = 0; i < localStorage.length; i++) {
+            const k = localStorage.key(i);
+            if (k && k.indexOf('godo_comment_') === 0) {
+              keys.push(k);
+            }
+          }
+        } catch (e) {}
+        return keys.sort().reverse();
+      }
+
+      function renderComments() {
+        cList.innerHTML = '';
+        const keys = getCommentKeys();
+        if (keys.length === 0) {
+          const empty = document.createElement('div');
+          empty.className = 'comment-empty';
+          empty.textContent = '아직 등록된 댓글이 없습니다. 첫 댓글을 남겨 보세요!';
+          cList.appendChild(empty);
+          return;
+        }
+        keys.forEach(function (k) {
+          let item = null;
+          try {
+            item = JSON.parse(localStorage.getItem(k) || 'null');
+          } catch (e) {}
+          if (!item || !item.text) return;
+
+          const card = document.createElement('div');
+          card.className = 'comment-item';
+
+          const head = document.createElement('div');
+          head.className = 'comment-head';
+
+          const author = document.createElement('span');
+          author.className = 'comment-author';
+          author.textContent = item.author || '익명';
+
+          const meta = document.createElement('div');
+          meta.className = 'comment-meta';
+
+          const dateSpan = document.createElement('span');
+          dateSpan.textContent = item.date || '';
+
+          const delBtn = document.createElement('button');
+          delBtn.type = 'button';
+          delBtn.className = 'comment-del';
+          delBtn.textContent = '삭제';
+          delBtn.addEventListener('click', function () {
+            try { localStorage.removeItem(k); } catch (e) {}
+            renderComments();
+            showToast('댓글을 삭제했어요');
+          });
+
+          meta.appendChild(dateSpan);
+          meta.appendChild(delBtn);
+          head.appendChild(author);
+          head.appendChild(meta);
+
+          const body = document.createElement('p');
+          body.className = 'comment-body';
+          body.textContent = item.text;
+
+          card.appendChild(head);
+          card.appendChild(body);
+          cList.appendChild(card);
+        });
+      }
+
+      renderComments();
+
+      cForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const authorVal = cAuthor.value.trim() || '방문자';
+        const bodyVal = cBody.value.trim();
+        if (!bodyVal) {
+          showToast('댓글 내용을 입력해 주세요');
+          return;
+        }
+        const now = new Date();
+        const dateStr = now.getFullYear() + '.' +
+          String(now.getMonth() + 1).padStart(2, '0') + '.' +
+          String(now.getDate()).padStart(2, '0') + ' ' +
+          String(now.getHours()).padStart(2, '0') + ':' +
+          String(now.getMinutes()).padStart(2, '0');
+        const key = 'godo_comment_' + String(Date.now());
+        try {
+          localStorage.setItem(key, JSON.stringify({
+            author: authorVal,
+            text: bodyVal,
+            date: dateStr
+          }));
+        } catch (err) {}
+        cBody.value = '';
+        renderComments();
+        showToast('댓글이 등록되었어요');
       });
     })();
   </script>
