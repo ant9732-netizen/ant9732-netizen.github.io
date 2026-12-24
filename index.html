@@ -93,8 +93,9 @@
   }
 
   .brand-mark {
-    width: 30px;
+    min-width: 38px;
     height: 30px;
+    padding: 0 7px;
     border-radius: 8px;
     background: var(--chalk-green);
     color: #FFFFFF;
@@ -103,7 +104,7 @@
     justify-content: center;
     font-family: "JetBrains Mono", monospace;
     font-weight: 700;
-    font-size: 0.9rem;
+    font-size: 0.84rem;
     flex-shrink: 0;
   }
 
@@ -491,6 +492,7 @@
     font-size: 1.06rem;
     color: var(--chalk-green);
     margin: 0 0 6px;
+    word-break: keep-all;
   }
 
   .photo-body p {
@@ -498,6 +500,7 @@
     font-size: 0.89rem;
     color: var(--ink-muted);
     line-height: 1.55;
+    word-break: keep-all;
   }
 
   .results-pills {
@@ -1031,8 +1034,8 @@
         </article>
 
         <article class="photo-card">
-          <div class="photo-wrap">
-            <img src="img/classroom.jpg" alt="2005년 판서식 강의 모습" style="object-position: center bottom;" />
+          <div class="photo-wrap" style="background:#17211D;">
+            <img src="img/classroom.jpg" alt="2005/09/27 판서식 강의 모습" style="width:100%; height:auto; object-fit:contain;" />
           </div>
           <div class="photo-body">
             <h3>2005년 판서식 강의 · 현재 4~5명 1:1 첨삭</h3>
