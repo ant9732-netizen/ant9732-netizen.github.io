@@ -519,6 +519,44 @@
     border-radius: 6px;
   }
 
+  .posters-row {
+    margin-top: 20px;
+    background: var(--paper-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px 18px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .posters-row h3 {
+    font-family: "Hahmlet", serif;
+    font-size: 1.06rem;
+    color: var(--chalk-green);
+    margin: 0 0 6px;
+  }
+
+  .posters-row p {
+    margin: 0 0 14px;
+    font-size: 0.89rem;
+    color: var(--ink-muted);
+    word-break: keep-all;
+  }
+
+  .posters-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .posters-grid img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    display: block;
+    background: #F4F2EA;
+  }
+
   /* Curriculum Tabs */
   .tabs-bar {
     display: grid;
@@ -1052,6 +1090,15 @@
             <p>한국학원총연합회 · 전국보습교육협의회 · 강남보습교육협의회 수여 모범학원 표창장입니다.</p>
           </div>
         </article>
+      </div>
+
+      <div class="posters-row">
+        <h3>과거 강사진 모습</h3>
+        <p>오랜 기간 함께해 온 이현우고도수학 강사진과 학원 전단지 기록입니다.</p>
+        <div class="posters-grid">
+          <img src="img/poster-green.jpg" alt="이현우고도수학 과거 강사진 전단지 1" />
+          <img src="img/poster-black.jpg" alt="이현우고도수학 과거 강사진 전단지 2" />
+        </div>
       </div>
     </section>
 
